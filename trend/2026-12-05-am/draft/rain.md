@@ -1,0 +1,11 @@
+# rain 메모
+- 실제 검색 횟수: 3회 (구글 뉴스 RSS 1, Bing 뉴스 RSS 1, WebSearch 1). 구글 RSS 링크는 본문 접근이 안 되어 Bing RSS의 원문 링크로 본문 확인.
+- 사실 확인 본문(서로 다른 언론 2곳):
+  - 전자신문 https://www.etnews.com/20261204000342
+  - 뉴시안 https://www.newsian.co.kr/news/articleView.html?idxno=102650
+- 구글 뉴스 헤드라인 확인: 한겨레, 금강일보, 한국재난안전뉴스 등(본문 미열람)
+- 사진 (src/ 저장, Openverse 경유 Flickr, 직접 열어 확인):
+  - rain_a.jpg 비 오는 서울 골목 늦가을 풍경, Vincent Lee, CC BY-SA 2.0 (자료사진), https://live.staticflickr.com/8629/15870800016_261741da72_b.jpg 인물 없음
+  - rain_b.jpg 비 오는 밤 우산 행인, jareed, CC BY 2.0 (자료사진), https://live.staticflickr.com/8467/8140596851_41f8f1fc88_b.jpg 행인 작게 찍힘, 간판 글자 일부 보임(로고 비중 작음)
+- 한계: 사진 속 계절은 가을 단풍(눈/겨울 사진 아님). 위키미디어 검색은 적합한 사진 없어 미사용. 지연 시 rain_a 대신 대체 가능.
+- 대설/기온 급락 수치는 기사에 구체 수치 없어 caption에서 제외. 시간 부족으로 render 미실행.

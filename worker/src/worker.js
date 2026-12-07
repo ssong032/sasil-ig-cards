@@ -471,6 +471,16 @@ async function onUpdate(env, u) {
       return tg(env, "sendMessage", { chat_id: chat, text: "이미 연결돼 있어요. /status 상태, /report 보고서" });
     }
     if (chatOwner !== chat) return;
+    if (/^\/draft(\s|$)/.test(text)) { // 가장 최근 쓰레드 글 초안을 바로 받아본다
+      const now = kstNow();
+      for (const d of [now.ymd, addDays(now.ymd, -1)]) {
+        for (const slot of ["pm", "noon", "am"]) {
+          const t = await rawText(`threads/${d}-${slot}.md`);
+          if (t && t.trim()) return say(env, t.trim());
+        }
+      }
+      return say(env, "아직 쓰레드 글이 없어요. 조금 뒤에 다시 /draft 해 주세요.");
+    }
     if (/^\/report(\s|$)/.test(text)) {
       const arg = text.split(/\s+/)[1], now = kstNow();
       return sendReport(env, isYmd(arg) ? arg : now.hour >= NOTIFY_FROM_HOUR ? addDays(now.ymd, 1) : now.ymd);

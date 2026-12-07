@@ -1,0 +1,4 @@
+# brief · 2026-12-07-pm
+조사 시각: 2026-12-07 09:00~09:15 KST. 실제 검색: Google Trends RSS 1, 뉴스 RSS 질의 6, WebSearch 11, WebFetch 3, Openverse 9, Wikimedia 4(429 제한 다수).
+후보: 국민연금공단(1000+), 네타냐후(정치인 제외), 머무르(오전 '유튜브 AI 음악'과 중복 제외), LG엔솔(200+), 박경혜(사진 부적합으로 제외), 이란(2000+), 아틀레티코 대 베티스(500+), 이영자(200+), 백지영(규모 작아 제외), 손흥민(12.04 이미 다룸).
+출처: 이란 news1.kr/world/usa-canada/6377731, view.asiae.co.kr/article/2026120706203126491, biz.heraldcorp.com/article/10960651 · 국민연금 segye.com/newsView/20261127507268, newneek.co/@newneek/article/49078 · 이강인 mt.co.kr/sports/2026/12/07/202612070619779159O, mydaily.co.kr/page/view/2026120705034714741, wikitree.co.kr/articles/1180883 · LG엔솔 mt.co.kr/en/industry/2026/12/06/2026120618362352341, m.news.nate.com/view/20261206n12119 · 이영자 tenasia.co.kr/article/2026120625914, m.news.nate.com/view/20261207n02512

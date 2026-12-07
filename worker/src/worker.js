@@ -435,6 +435,21 @@ async function onBatchCallback(env, q) {
   if (meta) await bxRefresh(env, b, meta, n, it);
 }
 
+// ---------- 쓰레드 일상글 초안 (threads/<YYYY-MM-DD>-<am|noon|pm>.md) ----------
+// 2026-12-08 사장님 지시: 오늘의 이슈 대신 쓰레드 글 초안만 받는다. 루틴이 파일을 push 하면 시각에 맞춰 글만 보낸다 (게시 안 함).
+const DRAFT_SLOTS = { am: "06:00", noon: "11:00", pm: "17:00" };
+async function maybeSendDrafts(env, now) {
+  for (const [slot, at] of Object.entries(DRAFT_SLOTS)) {
+    if (now.min < hm(at) || now.min > hm(at) + SLOT_GIVEUP_MIN) continue;
+    const key = `draft:${now.ymd}-${slot}`;
+    if (await env.STATE.get(key)) continue;
+    const text = await rawText(`threads/${now.ymd}-${slot}.md`);
+    if (!text || !text.trim()) continue;
+    const r = await say(env, text.trim());
+    if (r && r.ok) await env.STATE.put(key, "1", { expirationTtl: 60 * 60 * 24 * 3 });
+  }
+}
+
 async function tick(env) {
   const now = kstNow();
   await maybeRefreshThreads(env);
@@ -442,6 +457,7 @@ async function tick(env) {
   await maybePublish(env, now);
   await maybeNotifyBatches(env, now);
   await maybePublishBatches(env, now);
+  await maybeSendDrafts(env, now);
 }
 
 // ---------- 웹훅 ----------
